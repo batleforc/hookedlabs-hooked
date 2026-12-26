@@ -68,7 +68,7 @@ Written by `hub-join`, or by hand. In `HOOKED_DIR` (`~/.claude/hooked`), mode 06
 - `allow` opens the risky routes to the hub; all off by default. Every write (any method but
   GET/HEAD) also needs this node's own `multiMachineDrive` flag. `launch` covers new sessions and
   resuming one (`/api/launch` with `resumeId`), and a Bento session the hub hands over
-  (`/api/bento/run`, the [Bento extension](https://github.com/batleforc/hooked-extension-bento)); `bypassPermissions` covers a mode switch to that
+  (`/api/bento/run`, the [Bento extension](https://github.com/batleforc/hooked-ext-bento)); `bypassPermissions` covers a mode switch to that
   mode and a launch or fork asking for it. A write to `/api/settings`, `/api/open-editor`,
   `/api/open-ghostty` or `/api/pick-folder` is always refused (it acts on this machine itself).
 - The file is re-read on every settings change: a changed config reconnects.
